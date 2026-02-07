@@ -18,6 +18,9 @@ EPH uses the following gateway intents:
 - "Server Members" - EPH uses the server members intent to view member information and receive member-related events.
 - "Message Content" - EPH uses the message content intent for auto reactions and to provide plaintext commands.
 
+> [!WARNING]
+> If these intents aren't enabled on your app, your EPH instance won't start.
+
 ## Environment Variables
 The following environment variables are required for EPH to start:
 
