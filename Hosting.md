@@ -18,6 +18,13 @@ EPH uses the following gateway intents:
 - "Server Members" - EPH uses the server members intent to view member information and receive member-related events.
 - "Message Content" - EPH uses the message content intent for auto reactions and to provide plaintext commands.
 
+## Environment Variables
+The following environment variables are required for EPH to start:
+
+- `REDIS_URL` - The connection URL of your running Redis instance.
+- `MONGO_URL` - The connection URL of your running MongoDB instance.
+- `DISCORD_TOKEN` - Your Discord bot token from the Discord Developer Poral.
+
 ## Local Hosting
 To host EPH on your own hardware (Linux, MacOS, or Windows),
 run the following commands inside your directory of choice:
@@ -34,10 +41,3 @@ Before starting, make sure to open the `.env` file and provide your bot token an
 
 If you don't have pnpm or node installed,
 I recommend installing [Volta](https://volta.sh), then running `volta install node pnpm`.
-
-## Environment Variables
-The following environment variables are required for EPH to start:
-
-- `REDIS_URL` - The connection URL of your running Redis instance.
-- `MONGO_URL` - The connection URL of your running MongoDB instance.
-- `DISCORD_TOKEN` - Your Discord bot token from the Discord Developer Poral.
