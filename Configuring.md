@@ -14,7 +14,6 @@ To manage admins, use the following commands:
 
 ## Managing Statuses
 By default, EPH will display a basic status saying "change me".
-You should use `ep statuses remove 1` to remove this status from rotation.
 
 EPH will randomly set one of your provided statuses every 2 minutes.
 
